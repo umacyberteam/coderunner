@@ -1,5 +1,5 @@
-import CodeRunner from "@/components/CodeRunner";
+import RunnerClient from "./runner-client";
 
 export default function Home() {
-  return <CodeRunner />;
+  return <RunnerClient />;
 }

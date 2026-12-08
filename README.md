@@ -21,7 +21,7 @@ JavaScript, TypeScript, Python, PHP, and Java.
    - Root directory: `./` if `package.json` is at repository root
 5. Deploy.
 
-No `server.js`, custom start command, or custom output directory is required on Vercel. Vercel manages the Next.js server and API route.
+No `server.js`, custom start command, or custom output directory is required on Vercel. Vercel manages the Next.js server and API route. The browser-only editor/terminal interface is loaded client-side (`ssr: false`) so Monaco/xterm browser dependencies are not evaluated during server-side page prerendering.
 
 ## Local checks
 ```bash
